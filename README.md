@@ -10,4 +10,4 @@ I wrote the first versions of the travel and coffee sites in July 2026 with HTML
 
 Plain HTML, CSS and JavaScript. Nothing to install: open `index.html`.
 
-Fonts: Familjen Grotesk, Archivo, Outfit and Gloock, all under the SIL Open Font License.
+Fonts: Familjen Grotesk, Archivo, Outfit, Gloock and Noto Nastaliq Urdu, all under the SIL Open Font License.

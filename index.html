@@ -9,7 +9,7 @@
     <meta property="og:image" content="https://muhammadnavyan2-bit.github.io/images/sawaal-welcome.jpg">
     <title>Muhammad Navyaan Saleh</title>
     <link rel="icon" href="icon.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
     <a class="skip" href="#work">Skip to the work</a>
@@ -21,9 +21,9 @@
                 <a href="#about">About</a>
                 <a href="#contact">Contact</a>
             </nav>
-            <h1>Muhammad Navyaan Saleh</h1>
+            <h1><span>Muhammad</span> <span>Navyaan Saleh</span></h1>
             <p class="lead">I build web apps and websites that work in Urdu and English.</p>
-            <p>Computer science student at Bahauddin Zakariya University, Multan.</p>
+            <p>Computer science student in Pakistan.</p>
             <div class="links">
                 <a class="button" href="#work">See my work</a>
                 <a class="button line" href="https://github.com/muhammadnavyan2-bit">GitHub</a>
@@ -44,7 +44,15 @@
             </div>
             <div class="shots">
                 <img src="images/sawaal-welcome.jpg" alt="First screen of Sawaal, with the word sawaal in Urdu on blue tiles" width="1400" height="875">
-                <img src="images/sawaal.jpg" alt="Sawaal answering a question in Urdu" width="1400" height="875" loading="lazy">
+                <div class="demo">
+                    <p class="demo-title">Try it. These are sample answers.</p>
+                    <div class="demo-ask" id="demo-ask">
+                        <button type="button" lang="ur" dir="rtl">آسمان نیلا کیوں ہے؟</button>
+                        <button type="button">What is a thread?</button>
+                        <button type="button" lang="ur" dir="rtl">RAM کیا ہے؟</button>
+                    </div>
+                    <p class="demo-answer" id="demo-answer" aria-live="off">Pick a question and watch the answer arrive.</p>
+                </div>
             </div>
         </section>
 
@@ -58,6 +66,12 @@
             </div>
             <div class="shots">
                 <img src="images/urdu.jpg" alt="List of tests with the average score for each skill" width="1408" height="880" loading="lazy">
+                <div class="quiz">
+                    <p class="quiz-title">One word is wrong. Tap it.</p>
+                    <p class="sentence" id="sentence" lang="ur" dir="rtl"></p>
+                    <p class="quiz-note" id="quiz-note" role="status"></p>
+                    <button class="button" id="quiz-next" type="button">Next sentence</button>
+                </div>
             </div>
         </section>
 
@@ -70,8 +84,8 @@
                 <a class="button" href="travel/">Open the site</a>
             </div>
             <div class="shots">
-                <img src="images/travel.jpg" alt="First screen of Explore Travels, with mountains in black and white" width="1408" height="880" loading="lazy">
-                <img src="images/travel-places.jpg" alt="Three tall photos of Paris, Dubai and Bali" width="1408" height="880" loading="lazy">
+                <button class="shot" type="button" aria-label="Bring to the front: First screen of Explore Travels, with mountains in black and white"><img src="images/travel.jpg" alt="First screen of Explore Travels, with mountains in black and white" width="1408" height="880" loading="lazy"></button>
+                <button class="shot" type="button" aria-label="Bring to the front: Three tall photos of Paris, Dubai and Bali"><img src="images/travel-places.jpg" alt="Three tall photos of Paris, Dubai and Bali" width="1408" height="880" loading="lazy"></button>
             </div>
         </section>
 
@@ -84,8 +98,8 @@
                 <a class="button" href="coffee/">Open the site</a>
             </div>
             <div class="shots">
-                <img src="images/coffee.jpg" alt="First screen of Explore Coffee, with milk poured into a cup" width="1408" height="880" loading="lazy">
-                <img src="images/coffee-order.jpg" alt="The drinks menu beside an order ticket" width="1408" height="880" loading="lazy">
+                <button class="shot" type="button" aria-label="Bring to the front: First screen of Explore Coffee, with milk poured into a cup"><img src="images/coffee.jpg" alt="First screen of Explore Coffee, with milk poured into a cup" width="1408" height="880" loading="lazy"></button>
+                <button class="shot" type="button" aria-label="Bring to the front: The drinks menu beside an order ticket"><img src="images/coffee-order.jpg" alt="The drinks menu beside an order ticket" width="1408" height="880" loading="lazy"></button>
             </div>
         </section>
 
@@ -93,9 +107,13 @@
             <div class="posters-text">
                 <h2>Cricket posters</h2>
                 <p>Match day, toss, result, best player and points table, in a club's own colours.</p>
-                <a class="button" href="http://www.fiverr.com/s/aezLkb7">Order on Fiverr</a>
+                <div class="links">
+                    <button class="button line" id="back" type="button" aria-label="Previous posters">Back</button>
+                    <button class="button line" id="next" type="button" aria-label="Next posters">Next</button>
+                    <a class="button" href="http://www.fiverr.com/s/aezLkb7">Order on Fiverr</a>
+                </div>
             </div>
-            <div class="strip" tabindex="0" role="group" aria-label="Cricket poster samples">
+            <div class="strip" id="strip" tabindex="0" role="group" aria-label="Cricket poster samples">
                 <img src="images/cricket-a.jpg" alt="Three match posters for made-up teams" width="1280" height="769" loading="lazy">
                 <img src="images/cricket-b.jpg" alt="Toss, result, best player and points table posters" width="1280" height="769" loading="lazy">
                 <img src="images/cricket-c.jpg" alt="The same posters in four different styles" width="1280" height="769" loading="lazy">
@@ -129,6 +147,6 @@
         </ul>
         <p class="small">&copy; 2026 Muhammad Navyaan Saleh</p>
     </footer>
-    <script src="script.js"></script>
+    <script src="script.js?v=2"></script>
 </body>
 </html>
