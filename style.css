@@ -42,7 +42,7 @@ h2 { font-size: clamp(2.5rem, 6vw, 5rem); }
 .knee { --bg: #12312f; --fg: #fff; --fill: #bfe8dc; --on: #0b2321; }
 .urdu { --bg: #d5e1f7; --fg: #101c33; --fill: #17338c; --on: #fff; }
 .travel { --bg: #0e1012; --fg: #fff; --fill: #f0852b; --on: #1c0d00; }
-.summarizer { --bg: #cfe3d8; --fg: #12261e; --fill: #174a3a; --on: #fff; }
+.plainpoint { --bg: #cfe3d8; --fg: #12261e; --fill: #174a3a; --on: #fff; }
 .coffee { --bg: #6f4e37; --fg: #fff; --fill: #f0b872; --on: #2b1a12; }
 
 .scores { padding-right: var(--side); }
