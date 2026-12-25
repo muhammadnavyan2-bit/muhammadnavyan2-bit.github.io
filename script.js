@@ -83,49 +83,6 @@ new IntersectionObserver((entries, observer) => {
     if (!questions.some((button) => button.getAttribute("aria-pressed") === "true")) showAnswer(0);
 }, { threshold: .6 }).observe($(".demo"));
 
-/* ---------- Tap the wrong word ---------- */
-const sentences = [
-    { words: ["وہ", "لڑکی", "بہت", "اچھا", "ہے۔"], wrong: 3, fix: "اچھی", why: "Correct. The girl is feminine, so the word changes too." },
-    { words: ["میں", "نے", "روز", "بازار", "جاتا", "ہوں۔"], wrong: 1, fix: null, why: "Correct. This word is not needed in the simple present." },
-    { words: ["کتاب", "میز", "پر", "رکھا", "ہے۔"], wrong: 3, fix: "رکھی", why: "Correct. A book is feminine in Urdu." },
-];
-let current = 0;
-
-function showSentence() {
-    const { words, wrong, fix, why } = sentences[current];
-    $("#quiz-note").textContent = "";
-    let isSolved = false;
-    $("#sentence").replaceChildren(...words.map((word, index) => {
-        const button = document.createElement("button");
-        button.type = "button";
-        button.textContent = word;
-        button.addEventListener("click", () => {
-            if (isSolved) return;
-            if (index !== wrong) {
-                $("#quiz-note").textContent = "That word is fine. Try another.";
-                button.classList.remove("wrong");
-                void button.offsetWidth; // lets the shake play again
-                button.classList.add("wrong");
-                return;
-            }
-            isSolved = true;
-            $("#quiz-note").textContent = why;
-            if (fix) {
-                button.textContent = fix;
-                button.classList.add("right");
-            } else {
-                button.remove();
-            }
-        });
-        return button;
-    }));
-}
-$("#quiz-next").addEventListener("click", () => {
-    current = (current + 1) % sentences.length;
-    showSentence();
-});
-showSentence();
-
 /* ---------- Posters: buttons, or drag with the mouse ---------- */
 const strip = $("#strip");
 const slide = (direction) => strip.scrollBy({ left: direction * strip.querySelector("img").offsetWidth, behavior: calm ? "auto" : "smooth" });

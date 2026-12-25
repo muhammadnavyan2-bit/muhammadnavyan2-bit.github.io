@@ -95,7 +95,7 @@ h2 { font-size: clamp(2.5rem, 6vw, 5rem); }
 .shot:not(.front):hover { filter: brightness(1.12); }
 
 /* Small Sawaal */
-.demo, .quiz { position: relative; z-index: 3; border-radius: 12px; background: #fff; color: var(--ink); box-shadow: 0 24px 60px rgb(0 0 0 / .35); }
+.demo { position: relative; z-index: 3; border-radius: 12px; background: #fff; color: var(--ink); box-shadow: 0 24px 60px rgb(0 0 0 / .35); }
 .demo { width: 74%; min-height: 19rem; margin: -20% 0 0 20%; padding: 1.4rem 1.5rem; }
 .demo-title { color: var(--soft); font-size: 1rem; }
 .demo-ask { display: flex; flex-wrap: wrap; gap: .5rem; margin: .75rem 0 1rem; }
@@ -106,18 +106,6 @@ h2 { font-size: clamp(2.5rem, 6vw, 5rem); }
 .demo-answer[dir="rtl"] { line-height: 2.3; }
 .demo-answer.typing::after { content: ""; display: inline-block; width: .5em; height: 1em; margin-inline-start: .2em; vertical-align: -.1em; background: #0f7a84; animation: blink .8s steps(2) infinite; }
 @keyframes blink { 50% { opacity: 0; } }
-
-/* Tap the wrong word */
-.quiz { width: min(26rem, 82%); margin: -34% 0 0 -3%; padding: 1.4rem 1.5rem 1.5rem; }
-.quiz-title { font-weight: 600; }
-.sentence { display: flex; flex-wrap: wrap; gap: .25rem; margin: .5rem 0; font-size: 1.45rem; line-height: 2.2; }
-.sentence button { padding: 0 .5rem; border: 0; border-bottom: 3px solid #b9c9ec; background: none; color: inherit; min-height: 48px; }
-.sentence button:hover { border-color: #17338c; }
-.sentence .right { background: #17338c; color: #fff; border-color: #17338c; border-radius: 6px; }
-.sentence .wrong { animation: shake .35s; border-color: #a3243b; }
-@keyframes shake { 25% { transform: translateX(-6px); } 75% { transform: translateX(6px); } }
-.quiz-note { min-height: 1.6em; margin-bottom: .75rem; }
-.quiz .button { min-height: 46px; }
 
 .button { transition: transform .15s; }
 .button:active { transform: scale(.97); }
@@ -134,7 +122,7 @@ h2 { font-size: clamp(2.5rem, 6vw, 5rem); }
     .about dl { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .shots img:only-child { width: 100%; border-radius: 10px 0 0 10px; }
     .posters-text .button { justify-self: start; }
-    .demo, .quiz { width: auto; margin: -12% var(--side) 0 0; }
+    .demo { width: auto; margin: -12% var(--side) 0 0; }
 }
 @media (max-width: 420px) { .about dl { grid-template-columns: minmax(0, 1fr); } }
 @media (prefers-reduced-motion: reduce) {
