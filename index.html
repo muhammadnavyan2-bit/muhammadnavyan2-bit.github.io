@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Muhammad Navyaan Saleh is a computer science student in Pakistan who builds web apps and websites in Urdu and English.">
+    <meta property="og:title" content="Muhammad Navyaan Saleh">
+    <meta property="og:description" content="Web apps and websites, in Urdu and English.">
+    <meta property="og:image" content="https://muhammadnavyan2-bit.github.io/images/sawaal-welcome.jpg">
+    <title>Muhammad Navyaan Saleh</title>
+    <link rel="icon" href="icon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a class="skip" href="#work">Skip to the work</a>
+
+    <header class="intro">
+        <div class="intro-text">
+            <nav aria-label="Main">
+                <a href="#work">Work</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <h1>Muhammad Navyaan Saleh</h1>
+            <p class="lead">I build web apps and websites that work in Urdu and English.</p>
+            <p>Computer science student at Bahauddin Zakariya University, Multan.</p>
+            <div class="links">
+                <a class="button" href="#work">See my work</a>
+                <a class="button line" href="https://github.com/muhammadnavyan2-bit">GitHub</a>
+            </div>
+        </div>
+        <img class="portrait" src="images/navyaan.jpg" alt="Navyaan Saleh in a blue suit" width="976" height="933">
+    </header>
+
+    <main id="work">
+        <!-- Each project gets a band in its own colours. -->
+        <section class="project sawaal">
+            <div class="text">
+                <h2>Sawaal</h2>
+                <p class="what">An AI chat assistant that handles Urdu properly, with its own web server in C++.</p>
+                <p>Answers appear word by word, right to left when they are in Urdu. The server keeps the API key hidden, runs each answer on its own thread, and turns errors into plain advice.</p>
+                <p class="made">C++17, WebSocket, JavaScript, Google Gemini</p>
+                <a class="button" href="https://github.com/muhammadnavyan2-bit/sawaal">Read the code</a>
+            </div>
+            <div class="shots">
+                <img src="images/sawaal-welcome.jpg" alt="First screen of Sawaal, with the word sawaal in Urdu on blue tiles" width="1400" height="875">
+                <img src="images/sawaal.jpg" alt="Sawaal answering a question in Urdu" width="1400" height="875" loading="lazy">
+            </div>
+        </section>
+
+        <section class="project urdu">
+            <div class="text">
+                <h2>Urdu work practice</h2>
+                <p class="what">30 tests for people who want to do Urdu language work.</p>
+                <p>Correct a sentence, compare two AI answers or translate a line. The app marks each answer straight away and brings back your mistakes.</p>
+                <p class="made">Python, HTML, CSS, JavaScript</p>
+                <a class="button" href="https://muhammadnavyan2-bit.github.io/urdu-work-practice/">Try a test</a>
+            </div>
+            <div class="shots">
+                <img src="images/urdu.jpg" alt="List of tests with the average score for each skill" width="1408" height="880" loading="lazy">
+            </div>
+        </section>
+
+        <section class="project travel">
+            <div class="text">
+                <h2>Explore Travels</h2>
+                <p class="what">A travel agency site where a photo opens into a trip plan.</p>
+                <p>Pick Paris, Dubai or Bali, choose how many days you have, and the plan writes itself.</p>
+                <p class="made">HTML, CSS, JavaScript</p>
+                <a class="button" href="travel/">Open the site</a>
+            </div>
+            <div class="shots">
+                <img src="images/travel.jpg" alt="First screen of Explore Travels, with mountains in black and white" width="1408" height="880" loading="lazy">
+                <img src="images/travel-places.jpg" alt="Three tall photos of Paris, Dubai and Bali" width="1408" height="880" loading="lazy">
+            </div>
+        </section>
+
+        <section class="project coffee">
+            <div class="text">
+                <h2>Explore Coffee</h2>
+                <p class="what">A coffee shop site with an order ticket that adds itself up.</p>
+                <p>Add a drink and it lands on the paper ticket beside the menu, with the total always in view.</p>
+                <p class="made">HTML, CSS, JavaScript</p>
+                <a class="button" href="coffee/">Open the site</a>
+            </div>
+            <div class="shots">
+                <img src="images/coffee.jpg" alt="First screen of Explore Coffee, with milk poured into a cup" width="1408" height="880" loading="lazy">
+                <img src="images/coffee-order.jpg" alt="The drinks menu beside an order ticket" width="1408" height="880" loading="lazy">
+            </div>
+        </section>
+
+        <section class="posters">
+            <div class="posters-text">
+                <h2>Cricket posters</h2>
+                <p>Match day, toss, result, best player and points table, in a club's own colours.</p>
+                <a class="button" href="http://www.fiverr.com/s/aezLkb7">Order on Fiverr</a>
+            </div>
+            <div class="strip" tabindex="0" role="group" aria-label="Cricket poster samples">
+                <img src="images/cricket-a.jpg" alt="Three match posters for made-up teams" width="1280" height="769" loading="lazy">
+                <img src="images/cricket-b.jpg" alt="Toss, result, best player and points table posters" width="1280" height="769" loading="lazy">
+                <img src="images/cricket-c.jpg" alt="The same posters in four different styles" width="1280" height="769" loading="lazy">
+            </div>
+        </section>
+    </main>
+
+    <section id="about" class="about">
+        <h2>About me</h2>
+        <div class="about-text">
+            <p class="what">I like finding out how things work, then making my own version.</p>
+            <p>I started with small HTML and CSS pages and moved on to apps with a server behind them. I grew up with Urdu and Punjabi, so I like making tools that handle Urdu properly.</p>
+            <p>I use AI tools such as ChatGPT and Claude in my work and say so openly. They help me with code and design. I choose what to build, test it and learn how it works.</p>
+        </div>
+        <dl>
+            <div><dt>I work with</dt><dd>C++, HTML, CSS and data structures</dd></div>
+            <div><dt>I am learning</dt><dd>JavaScript, Python, SQL and AI automation</dd></div>
+            <div><dt>I speak</dt><dd>Urdu, Punjabi and English</dd></div>
+            <div><dt>I study</dt><dd>BS Computer Science, finishing in 2029</dd></div>
+        </dl>
+    </section>
+
+    <footer id="contact" class="contact">
+        <h2>Have something to build or translate?</h2>
+        <p><a class="mail" href="mailto:muhammadnavyan2@gmail.com">muhammadnavyan2@gmail.com</a></p>
+        <button id="copy" class="button line" type="button">Copy email</button>
+        <ul>
+            <li><a href="https://github.com/muhammadnavyan2-bit">GitHub</a></li>
+            <li><a href="http://www.fiverr.com/s/emdammm">Urdu translation on Fiverr</a></li>
+            <li><a href="http://www.fiverr.com/s/aezLkb7">Cricket posters on Fiverr</a></li>
+        </ul>
+        <p class="small">&copy; 2026 Muhammad Navyaan Saleh</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

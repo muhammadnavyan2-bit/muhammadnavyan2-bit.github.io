@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Explore Coffee: a coffee shop website design with a working order ticket.">
+    <title>Explore Coffee</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="hero">
+        <div class="bar">
+            <a class="logo" href="#top">Explore Coffee</a>
+            <nav aria-label="Main">
+                <a href="#menu">Menu</a>
+                <a href="#about">About</a>
+            </nav>
+        </div>
+        <div class="hero-text" id="top">
+            <h1>Fresh Coffee Every Morning</h1>
+            <p>Brewed with love from the finest beans.</p>
+            <a class="button" href="#menu">Order now</a>
+        </div>
+    </header>
+
+    <main>
+        <section id="menu" class="menu">
+            <div class="drinks">
+                <h2>Our special drinks</h2>
+                <article class="drink">
+                    <img src="images/latte.jpg" alt="Latte with leaf art in a black cup" loading="lazy" width="900" height="1348">
+                    <div><h3>Latte</h3><p>Rich and creamy coffee.</p><p class="price">Rs 650</p>
+                    <button type="button" data-add="Latte" data-price="650">Add latte</button></div>
+                </article>
+                <article class="drink">
+                    <img src="images/cappuccino.jpg" alt="Three cappuccinos on a wooden table between plants" loading="lazy" width="900" height="1350">
+                    <div><h3>Cappuccino</h3><p>Smooth and frothy coffee.</p><p class="price">Rs 600</p>
+                    <button type="button" data-add="Cappuccino" data-price="600">Add cappuccino</button></div>
+                </article>
+                <article class="drink">
+                    <img src="images/espresso.jpg" alt="Coffee beans, ground coffee and a finished cup from above" loading="lazy" width="900" height="1350">
+                    <div><h3>Espresso</h3><p>Strong and bold coffee.</p><p class="price">Rs 400</p>
+                    <button type="button" data-add="Espresso" data-price="400">Add espresso</button></div>
+                </article>
+            </div>
+
+            <aside class="ticket" aria-labelledby="ticket-title">
+                <h2 id="ticket-title">Your order</h2>
+                <p id="empty">Nothing here yet. Add a drink to start.</p>
+                <ul id="lines"></ul>
+                <p class="total" id="total-row" hidden><span>Total</span><strong id="total"></strong></p>
+                <button type="button" id="place" hidden>Place order</button>
+                <p id="done" role="status"></p>
+            </aside>
+        </section>
+
+        <section id="about" class="about">
+            <h2>Why choose us?</h2>
+            <dl>
+                <div><dt>Premium beans</dt><dd>Freshly sourced coffee beans.</dd></div>
+                <div><dt>Fast delivery</dt><dd>Hot coffee at your doorstep.</dd></div>
+                <div><dt>Friendly staff</dt><dd>Excellent customer care.</dd></div>
+            </dl>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Explore Coffee. A design project, not a real shop. Prices are samples.</p>
+        <a href="../">More work by Navyaan Saleh</a>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Explore Travels: a travel agency website design with a small trip planner for Paris, Dubai and Bali.">
+    <title>Explore Travels</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="hero">
+        <div class="bar">
+            <a class="logo" href="#top">Explore Travels</a>
+            <nav aria-label="Main">
+                <a href="#destinations">Destinations</a>
+                <a href="#plan">Plan a trip</a>
+            </nav>
+        </div>
+        <div class="hero-text" id="top">
+            <h1>Explore the World</h1>
+            <p>Discover breathtaking destinations, unforgettable adventures, and memories that last forever.</p>
+            <a class="button" href="#plan">Plan a trip</a>
+        </div>
+    </header>
+
+    <main>
+        <section id="destinations">
+            <h2 class="section-title">Popular destinations</h2>
+            <div class="posters">
+                <button class="poster" type="button" data-place="paris" style="--photo:url(images/paris.jpg)">
+                    <span class="name">Paris</span>
+                    <span class="line">City of Lights and iconic landmarks.</span>
+                    <span class="best">Best in April to June, and September</span>
+                </button>
+                <button class="poster" type="button" data-place="dubai" style="--photo:url(images/dubai.jpg)">
+                    <span class="name">Dubai</span>
+                    <span class="line">Modern skyline with luxury.</span>
+                    <span class="best">Best in November to March</span>
+                </button>
+                <button class="poster" type="button" data-place="bali" style="--photo:url(images/bali.jpg)">
+                    <span class="name">Bali</span>
+                    <span class="line">Beautiful beaches and peaceful nature.</span>
+                    <span class="best">Best in April to October</span>
+                </button>
+            </div>
+        </section>
+
+        <section id="plan" class="plan">
+            <div class="controls">
+                <h2>Plan a trip</h2>
+                <fieldset>
+                    <legend>Where to?</legend>
+                    <div class="choices" id="places">
+                        <label><input type="radio" name="place" value="paris" checked><span>Paris</span></label>
+                        <label><input type="radio" name="place" value="dubai"><span>Dubai</span></label>
+                        <label><input type="radio" name="place" value="bali"><span>Bali</span></label>
+                    </div>
+                </fieldset>
+                <label class="days" for="days">How many days? <output id="days-out" for="days">3</output></label>
+                <input id="days" type="range" min="1" max="5" value="3">
+            </div>
+            <div class="result" aria-live="polite">
+                <h3 id="plan-title">3 days in Paris</h3>
+                <ol id="plan-list"></ol>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Explore Travels. A design project, not a real travel agency.</p>
+        <a href="../">More work by Navyaan Saleh</a>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
