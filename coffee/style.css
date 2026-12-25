@@ -5,6 +5,7 @@
 :root { --brown: #6f4e37; --dark: #2b1a12; --steel: #d5dcdd; --foam: #ffffff; --crema: #f0b872; --side: clamp(20px, 5vw, 80px); }
 
 * { margin: 0; padding: 0; box-sizing: border-box; }
+[hidden] { display: none !important; }
 html { scroll-behavior: smooth; }
 body { background: var(--steel); color: var(--dark); font: 400 1.125rem/1.5 "Outfit", Arial, sans-serif; }
 a { color: inherit; }
