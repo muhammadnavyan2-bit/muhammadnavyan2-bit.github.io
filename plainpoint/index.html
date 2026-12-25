@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Explains a long English text in a few simple sentences, with C++ rules and no AI."><title>PlainPoint</title><link rel="stylesheet" href="css/style.css"></head>
+<body>
+<header><h1>PlainPoint</h1><p>A summarizer written in C++, without AI. Explains a long text in a few simple sentences. Your text never leaves this computer.</p></header>
+<main>
+<section><label for="text">Your text</label>
+<textarea id="text" dir="auto" placeholder="Paste an English article or your notes"></textarea>
+<p id="count" class="small">0 words, 0 characters</p>
+<fieldset class="modes"><legend>Type of summary</legend>
+<label><input type="radio" name="mode" value="simple" checked> Simple summary</label>
+<label><input type="radio" name="mode" value="key"> Key sentences</label></fieldset>
+<div class="row" id="lengthRow" hidden><label for="share">Keep <b id="shareText">30%</b></label><input id="share" type="range" min="10" max="70" step="10" value="30"></div>
+<div class="row"><button id="go">Summarize</button><button id="sample" class="line">Try a sample</button><button id="open" class="line">Open a .txt file</button><input id="file" type="file" accept=".txt,text/plain" hidden></div>
+<p id="fileInfo" class="small" role="status">Shortcut: Ctrl + Enter</p></section>
+<section class="out"><h2>Summary</h2><div id="result" dir="auto" aria-live="polite"><p class="small">Your summary will appear here.</p></div>
+<div class="row"><p id="info" class="small"></p><button id="copy" class="plain" hidden>Copy</button></div></section>
+</main><footer><a href="https://github.com/muhammadnavyan2-bit/plainpoint">See the code</a></footer><script src="js/engine.js"></script><script src="js/script.js"></script></body></html>
