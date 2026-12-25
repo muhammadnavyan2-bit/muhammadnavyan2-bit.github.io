@@ -39,9 +39,17 @@ h2 { font-size: clamp(2.5rem, 6vw, 5rem); }
 .project .text > p:not(.what) { max-width: 44ch; }
 .project .made { margin: 1.25rem 0 1.75rem; font-weight: 600; }
 .sawaal { --bg: #1d3f95; --fg: #fff; --fill: #fff; --on: #16317a; }
+.knee { --bg: #12312f; --fg: #fff; --fill: #bfe8dc; --on: #0b2321; }
 .urdu { --bg: #d5e1f7; --fg: #101c33; --fill: #17338c; --on: #fff; }
 .travel { --bg: #0e1012; --fg: #fff; --fill: #f0852b; --on: #1c0d00; }
 .coffee { --bg: #6f4e37; --fg: #fff; --fill: #f0b872; --on: #2b1a12; }
+
+.scores { padding-right: var(--side); }
+.scores h3 { margin-bottom: 1.5rem; font-size: 1.25rem; }
+.scores dl > div { display: grid; grid-template-columns: 1fr auto; margin-bottom: 1.5rem; }
+.scores dd { font-weight: 600; }
+.scores dl > div::after { content: ""; grid-column: 1 / -1; height: 18px; margin-top: .4rem; border-radius: 4px; background: linear-gradient(#6fa398, #6fa398) 0 / var(--v) 100% no-repeat rgb(255 255 255 / .14); }
+.scores .final::after { background-image: linear-gradient(#bfe8dc, #bfe8dc); }
 
 /* The second picture sits lower and runs off the edge of the screen. */
 .shots { display: grid; }

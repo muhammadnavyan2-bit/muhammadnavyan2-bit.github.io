@@ -9,7 +9,7 @@
     <meta property="og:image" content="https://muhammadnavyan2-bit.github.io/images/sawaal-welcome.jpg">
     <title>Muhammad Navyaan Saleh</title>
     <link rel="icon" href="icon.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="style.css?v=4">
+    <link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
     <a class="skip" href="#work">Skip to the work</a>
@@ -53,6 +53,25 @@
                     </div>
                     <p class="demo-answer" id="demo-answer" aria-live="off">Pick a question and watch the answer arrive.</p>
                 </div>
+            </div>
+        </section>
+
+        <section class="project knee">
+            <div class="text">
+                <h2>Knee <span style="white-space:nowrap">X-ray</span> grading</h2>
+                <p class="what">A model that grades knee arthritis from an X-ray, from 0 to 4.</p>
+                <p>I trained three neural networks and averaged their answers. The hardest part is the "doubtful" grade, which looks a lot like its neighbours. This is a learning project, not a medical tool.</p>
+                <p class="made">Python, PyTorch, Google Colab</p>
+                <a class="button" href="https://github.com/muhammadnavyan2-bit/knee-xray-grading">Read the code</a>
+            </div>
+            <div class="scores">
+                <h3>Exact grade on test images</h3>
+                <dl>
+                    <div style="--v:59.1%"><dt>First model</dt><dd>59.1%</dd></div>
+                    <div style="--v:63.3%"><dt>Retrained on a GPU</dt><dd>63.3%</dd></div>
+                    <div class="final" style="--v:66.4%"><dt>Three models together</dt><dd>66.4%</dd></div>
+                </dl>
+                <p>The final version is within one grade 94.4% of the time.</p>
             </div>
         </section>
 
@@ -141,6 +160,6 @@
         </ul>
         <p class="small">&copy; 2026 Muhammad Navyaan Saleh</p>
     </footer>
-    <script src="script.js?v=4"></script>
+    <script src="script.js?v=5"></script>
 </body>
 </html>
